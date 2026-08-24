@@ -1,0 +1,63 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+
+    background: #050505;
+    color: #00ff66;
+
+    font-family: "Courier New", monospace;
+
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.terminal {
+    width: 90%;
+    max-width: 700px;
+
+    padding: 30px;
+
+    border: 1px solid #00ff66;
+
+    box-shadow: 0 0 25px rgba(0, 255, 100, 0.25);
+
+    background: #000;
+}
+
+#tela {
+    min-height: 350px;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    white-space: pre-line;
+}
+
+#botao {
+    display: none;
+
+    background: #00ff66;
+
+    color: #000;
+
+    border: none;
+
+    padding: 12px 25px;
+
+    font-family: "Courier New", monospace;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+#botao:hover {
+    background: white;
+}
